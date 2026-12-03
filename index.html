@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>AssignMente</h2>
+
+            <nav>
+                <a href="#" class="active">Dashboard</a>
+                <a href="#">My Assignments</a>
+                <a href="#">Completed</a>
+                <a href="#">Pending</a>
+            </nav>
+
+            <div class="profile">
+                <h3>Student</h3>
+                <p>Manage your tasks</p>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header>
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Welcome back! Track your assignments.</p>
+                </div>
+
+                <button id="addBtn">+ Add Assignment</button>
+            </header>
+
+            <!-- Statistics -->
+            <section class="stats">
+
+                <div class="stat-card">
+                    <h3>Total Assignments</h3>
+                    <h2 id="totalCount">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Pending</h3>
+                    <h2 id="pendingCount">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Completed</h3>
+                    <h2 id="completedCount">0</h2>
+                </div>
+
+            </section>
+
+            <!-- Assignment Form -->
+            <section class="assignment-form" id="assignmentForm">
+
+                <h2>Add New Assignment</h2>
+
+                <form id="taskForm">
+
+                    <input type="text"
+                           id="title"
+                           placeholder="Assignment Title"
+                           required>
+
+                    <input type="text"
+                           id="subject"
+                           placeholder="Subject"
+                           required>
+
+                    <input type="date"
+                           id="deadline"
+                           required>
+
+                    <button type="submit">Save Assignment</button>
+
+                </form>
+
+            </section>
+
+            <!-- Assignment List -->
+            <section class="assignment-section">
+
+                <h2>My Assignments</h2>
+
+                <div class="assignment-list" id="assignmentList">
+
+                    <!-- JavaScript will add assignments here -->
+
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
